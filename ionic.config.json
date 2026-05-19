@@ -1,0 +1,7 @@
+{
+  "name": "enterprise",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

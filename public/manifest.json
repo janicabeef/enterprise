@@ -1,0 +1,8 @@
+{
+  "short_name": "Chooks ERP",
+  "name": "Chooks to Go — Damilag Branch ERP",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#B85A30",
+  "background_color": "#ffffff"
+}
